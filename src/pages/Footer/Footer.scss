@@ -1,0 +1,81 @@
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 80px;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+
+  img {
+    filter: var(--logo-filter);
+    transition: filter 0.3s ease;
+  }
+
+  .footer-links {
+    .footer-item {
+      .footer-link {
+        color: var(--text-color);
+        transition: color 0.3s ease;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 170%;
+      }
+    }
+  }
+
+  .subscribe-box {
+    margin-top: 36px;
+
+    .subscribe-form {
+      display: flex;
+      align-items: center;
+      margin-bottom: 18px;
+
+      .subscribe-input {
+        width: 204px;
+      }
+
+      .subscribe-btn {
+        margin: 0 auto;
+        margin-left: 36px;
+        padding: 10px 24px; // keep horizontal padding but matching original height
+      }
+    }
+
+    .subscribe-note {
+      color: var(--text-color);
+      opacity: 0.7;
+      transition: color 0.3s ease;
+      font-size: 6px;
+      font-weight: 400;
+      line-height: 7px;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+
+    .footer-links {
+      padding: 0;
+    }
+
+    .subscribe-box {
+      margin-top: 0;
+
+      .subscribe-form {
+        flex-direction: column;
+        gap: 15px;
+
+        .subscribe-btn {
+          margin-left: 0;
+        }
+      }
+    }
+  }
+}

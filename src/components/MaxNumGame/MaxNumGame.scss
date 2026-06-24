@@ -1,0 +1,22 @@
+.max-num-game {
+  .max-num-game-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .inputs-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 38px;
+    margin: 36px 0;
+  }
+
+  .result-text {
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+  }
+}

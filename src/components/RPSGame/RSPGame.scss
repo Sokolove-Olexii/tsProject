@@ -1,0 +1,85 @@
+.rps-game {
+  position: relative;
+
+  .rps-game-content {
+    position: relative;
+  }
+
+  .center-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .choices {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 38px;
+
+    .choice-btn {
+      cursor: pointer;
+      border: none;
+      width: 90px;
+      height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 25px;
+      background: rgb(0, 0, 0);
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      &:active {
+        transform: scale(0.95);
+        box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+      }
+
+      img {
+        width: 60%;
+        height: 60%;
+      }
+    }
+  }
+
+  .result {
+    margin-bottom: 36px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 15px;
+  }
+
+  .pc-result-div {
+    display: flex;
+    padding: 12px 30px;
+    border-radius: 25px;
+    background: var(--text-color);
+    color: var(--card-bg);
+    font-size: 14px;
+    font-weight: 400;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  .score-div {
+    display: flex;
+    text-align: start;
+    position: absolute;
+    top: 20px;
+    right: 0px;
+
+    .score-text {
+      color: var(--text-color);
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 170%;
+      transition: color 0.3s ease;
+    }
+  }
+}

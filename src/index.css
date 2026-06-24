@@ -1,0 +1,111 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #ffffff;
+  --input-bg: #e5e5e5;
+  --hover-bg: #f0f0f0;
+  --border-color: #1a1a1a;
+  --logo-filter: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.dark-theme {
+  --bg-color: #2b2b2b;
+  --text-color: #f0f0f0;
+  --card-bg: #383838;
+  --input-bg: #4a4a4a;
+  --hover-bg: #555555;
+  --border-color: #666666;
+  --logo-filter: invert(1) brightness(100);
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+ul,
+h1,
+h2,
+h3,
+h4,
+p,
+button {
+  padding: 0;
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+img,
+button {
+  display: block;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  appearance: textfield;
+}
+
+.game-section {
+  margin: 40px auto;
+  max-width: 800px;
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.game-title {
+  text-align: center;
+  font-weight: 400;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.game-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  position: relative;
+}
+
+@media screen and (max-width: 768px) {
+  .game-section {
+    margin: 30px auto;
+  }
+
+  .game-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .game-content {
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+  }
+}

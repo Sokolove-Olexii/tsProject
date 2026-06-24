@@ -1,0 +1,20 @@
+.rand-num-game {
+  .form {
+    display: inline-block;
+    position: relative;
+
+    .btn {
+      position: absolute;
+      top: 0;
+      right: 0;
+      outline: none;
+      border: none;
+      display: inline-block;
+      background: rgb(0, 0, 0);
+      color: #fff;
+      padding: 10px;
+      border-radius: 0px 20px 20px 0px;
+      cursor: pointer;
+    }
+  }
+}

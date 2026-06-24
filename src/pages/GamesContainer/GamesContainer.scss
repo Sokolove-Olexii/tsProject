@@ -1,0 +1,17 @@
+.title {
+  text-align: center;
+  font-weight: 400;
+  font-size: 32px;
+  margin: 40px 0;
+}
+
+.mainSec {
+  display: flex;
+  justify-content: center;
+}
+
+.mainDiv {
+  background-color: var(--card-bg);
+  padding: 0 50px;
+  transition: background-color 0.3s ease;
+}
